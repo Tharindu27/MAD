@@ -1,0 +1,34 @@
+{
+	"functions": {
+		"source": "functions"
+	},
+	"flutter": {
+		"platforms": {
+			"android": {
+				"default": {
+					"projectId": "smart-dc20a",
+					"appId": "1:776433831510:android:3b2a7188bb447c5e96f5f7",
+					"fileOutput": "android/app/google-services.json"
+				}
+			},
+			"ios": {
+				"default": {
+					"projectId": "smart-dc20a",
+					"appId": "1:776433831510:ios:b3c67f6ec49dd22696f5f7",
+					"uploadDebugSymbols": false,
+					"fileOutput": "ios/Runner/GoogleService-Info.plist"
+				}
+			},
+			"dart": {
+				"lib/firebase_options.dart": {
+					"projectId": "smart-dc20a",
+					"configurations": {
+						"android": "1:776433831510:android:3b2a7188bb447c5e96f5f7",
+						"ios": "1:776433831510:ios:b3c67f6ec49dd22696f5f7",
+						"web": "1:776433831510:web:0aad83ac3f30c97a96f5f7"
+					}
+				}
+			}
+		}
+	}
+}
